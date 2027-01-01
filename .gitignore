@@ -1,0 +1,17 @@
+# Build outputs & local Python environment
+build/
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# Recorded WAV dataset (keep in Releases or external storage)
+dataset/
+
+# Keep shared VS Code configs if your .gitignore already allows them
+!.vscode/*
+
+# Secrets & local machine overrides
+.env
+.env.*
+*.local
